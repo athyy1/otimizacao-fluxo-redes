@@ -1,10 +1,13 @@
-# Otimização de Fluxo em Redes
+# Otimização de Fluxo em Redes - UNIVASF
 
-Este projeto resolve um problema de otimização de fluxo em redes hidráulicas, utilizando técnicas de Programação Linear e Mínimos Quadrados.
+**Universidade Federal do Vale do São Francisco (UNIVASF)**  
+*Colegiado de Engenharia de Computação*
+
+Este projeto foi desenvolvido como parte da disciplina de **Álgebra Linear**, abordando um problema complexo de otimização de fluxo em redes hidráulicas. Utilizamos técnicas avançadas de **Programação Linear** e **Mínimos Quadrados** para modelar e resolver o sistema.
 
 ## Descrição do Problema
 
-O objetivo é determinar as vazões ótimas em uma rede de tubulações para minimizar o fluxo total bombeado, respeitando as restrições de conservação de massa nos nós e as capacidades máximas das bombas e tubulações.
+O objetivo é determinar as vazões ótimas em uma rede de tubulações para minimizar o fluxo total bombeado, garantindo a eficiência do sistema e respeitando rigorosamente as restrições de conservação de massa nos nós e as capacidades máximas das bombas e tubulações.
 
 ## Estrutura do Repositório
 
