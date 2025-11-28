@@ -1,7 +1,6 @@
 # Otimização de Fluxo em Redes - UNIVASF
 
 **Universidade Federal do Vale do São Francisco (UNIVASF)**  
-*Colegiado de Engenharia de Computação*
 
 Este projeto foi desenvolvido como parte da disciplina de **Álgebra Linear**, abordando um problema complexo de otimização de fluxo em redes hidráulicas. Utilizamos técnicas avançadas de **Programação Linear** e **Mínimos Quadrados** para modelar e resolver o sistema.
 
